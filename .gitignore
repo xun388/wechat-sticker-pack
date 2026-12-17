@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 流水线中间产物
+raw/
+cutout/
+final/
+output/
+微信表情包_*/
+微信表情包_*.zip
+
+# 但保留示例与展示素材
+!docs/
+!examples/pack.json
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

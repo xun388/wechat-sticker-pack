@@ -1,0 +1,28 @@
+{
+  "pack_name": "示例小橘",
+  "output_dir": "./output",
+  "icon_id": "01",
+  "cover_id": "02",
+  "banner_ids": ["01", "02", "05", "06"],
+  "theme": {
+    "bg": [253, 246, 240]
+  },
+  "theme_assets": {
+    "bg_top": [255, 248, 240],
+    "bg_bottom": [252, 232, 214],
+    "ink": [122, 74, 44],
+    "ink_sub": [176, 122, 88],
+    "accent": [238, 138, 92],
+    "soft": [255, 216, 188]
+  },
+  "items": [
+    { "id": "01", "name": "开心欢呼", "src_url": "../docs/sample/01.jpg" },
+    { "id": "02", "name": "害羞比心", "src_url": "../docs/sample/02.jpg" },
+    { "id": "03", "name": "无语", "src_url": "../docs/sample/03.jpg" },
+    { "id": "04", "name": "困了", "src_url": "../docs/sample/04.jpg" },
+    { "id": "05", "name": "鼓掌", "src_url": "../docs/sample/05.jpg" },
+    { "id": "06", "name": "求抱抱", "src_url": "../docs/sample/06.jpg" },
+    { "id": "07", "name": "大哭", "src_url": "../docs/sample/07.jpg" },
+    { "id": "08", "name": "生气", "src_url": "../docs/sample/08.jpg" }
+  ]
+}

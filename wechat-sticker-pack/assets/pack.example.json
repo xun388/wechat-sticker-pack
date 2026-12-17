@@ -1,0 +1,29 @@
+{
+  "_comment": "清单模板。src_url 支持 http(s) 链接或本地路径（相对清单所在目录）。output_dir 可省略；填相对路径时按清单所在目录解析。",
+  "pack_name": "示例专辑名",
+  "output_dir": "./output",
+  "icon_id": "01",
+  "cover_id": "02",
+  "banner_ids": ["01", "02", "05", "06"],
+  "theme": {
+    "bg": [251, 243, 245]
+  },
+  "theme_assets": {
+    "bg_top": [255, 247, 243],
+    "bg_bottom": [252, 231, 234],
+    "ink": [122, 70, 84],
+    "ink_sub": [178, 124, 136],
+    "accent": [240, 150, 172],
+    "soft": [255, 214, 224]
+  },
+  "items": [
+    { "id": "01", "name": "开心欢呼", "src_url": "raw/01.png" },
+    { "id": "02", "name": "害羞比心", "src_url": "raw/02.png" },
+    { "id": "03", "name": "无语", "src_url": "raw/03.png" },
+    { "id": "04", "name": "困了", "src_url": "raw/04.png" },
+    { "id": "05", "name": "鼓掌", "src_url": "raw/05.png" },
+    { "id": "06", "name": "求抱抱", "src_url": "raw/06.png" },
+    { "id": "07", "name": "大哭", "src_url": "https://example.com/stickers/07.png" },
+    { "id": "08", "name": "生气", "src_url": "https://example.com/stickers/08.png" }
+  ]
+}
